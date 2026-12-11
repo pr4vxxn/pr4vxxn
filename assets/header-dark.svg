@@ -1,76 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="silicon dreams. you have been here before">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="SILICON ABYSS. forged in void, awakened in firmware">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#000"/>
-      <stop offset=".55" stop-color="#121212"/>
-      <stop offset="1" stop-color="#2b2b2b"/>
+      <stop offset="0" stop-color="#040203"/>
+      <stop offset=".55" stop-color="#0d0306"/>
+      <stop offset="1" stop-color="#1c0409"/>
+    </linearGradient>
+    <radialGradient id="abyss" cx=".5" cy=".52" r=".55">
+      <stop offset="0" stop-color="#8f0018" stop-opacity=".42"/>
+      <stop offset=".45" stop-color="#3a000b" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".72">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".92"/>
+    </radialGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dc143c" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#dc143c" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#dc143c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7ecee"/>
+      <stop offset=".68" stop-color="#d8c3c7"/>
+      <stop offset="1" stop-color="#a83244"/>
     </linearGradient>
     <pattern id="trace" width="160" height="120" patternUnits="userSpaceOnUse">
-      <g fill="none" stroke="#fff" stroke-width="1">
+      <g fill="none" stroke="#c8102e" stroke-width="1">
         <path d="M0 20h46l18 18h96"/>
         <path d="M24 120V84l18-18h34l12-12V0"/>
         <path d="M160 92h-36l-16 16v12"/>
         <path d="M0 74h14l10 10h26"/>
         <path d="M118 0v22l14 14v30"/>
       </g>
-      <g fill="#fff">
-        <circle cx="46" cy="20" r="2"/><circle cx="76" cy="66" r="2"/>
-        <circle cx="124" cy="92" r="2"/><circle cx="50" cy="84" r="2"/>
+      <g fill="#ff1e3c">
+        <circle cx="46" cy="20" r="2"/>
+        <circle cx="76" cy="66" r="2"/>
+        <circle cx="124" cy="92" r="2"/>
+        <circle cx="50" cy="84" r="2"/>
         <circle cx="132" cy="66" r="2"/>
       </g>
     </pattern>
-    <pattern id="die" width="18" height="18" patternUnits="userSpaceOnUse">
-      <rect x=".5" y=".5" width="17" height="17" fill="none" stroke="#fff" stroke-width=".6"/>
+    <pattern id="die" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x=".5" y=".5" width="15" height="15" fill="none" stroke="#c8102e" stroke-width=".65"/>
     </pattern>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#fff"/>
+      <rect width="4" height="1" fill="#ff1e3c"/>
     </pattern>
-    <clipPath id="wafer"><circle cx="1070" cy="130" r="104"/></clipPath>
-    <radialGradient id="vig" cx=".5" cy=".5" r=".72">
-      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
-      <stop offset="1" stop-color="#000" stop-opacity=".85"/>
-    </radialGradient>
-    <filter id="haze" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="42"/></filter>
-    <filter id="soft" x="-50%" y="-400%" width="200%" height="900%"><feGaussianBlur stdDeviation="6"/></filter>
-    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <clipPath id="wafer"><circle cx="1065" cy="150" r="96"/></clipPath>
+    <filter id="haze" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="crimsonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="textGlow" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="0 0 0 0 0.85  0 0 0 0 0.04  0 0 0 0 0.14  0 0 0 0.95 0" result="r"/>
+      <feMerge>
+        <feMergeNode in="r"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
   </defs>
 
-  <rect width="1200" height="260" fill="url(#bg)"/>
-  <rect width="1200" height="260" fill="url(#trace)" opacity=".07"/>
+  <!-- abyss backdrop & circuit veins -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#trace)" opacity=".14"/>
+  <rect width="1200" height="300" fill="url(#abyss)"/>
 
-  <!-- wafer / die shot -->
-  <g opacity=".1">
-    <rect x="960" y="20" width="220" height="220" fill="url(#die)" clip-path="url(#wafer)"/>
-    <circle cx="1070" cy="130" r="104" fill="none" stroke="#fff" stroke-width="1.2"/>
-    <path d="M1056 234h28" stroke="#fff" stroke-width="3"/>
-  </g>
-  <g opacity=".06" fill="none" stroke="#fff">
-    <rect x="44" y="70" width="120" height="120"/>
-    <rect x="68" y="94" width="72" height="72"/>
-    <path d="M44 100h-30M44 130h-30M44 160h-30M164 100h30M164 130h30M164 160h30M74 70V44M104 70V44M134 70V44M74 190v26M104 190v26M134 190v26"/>
+  <!-- gothic outer frame & corner thorns -->
+  <g fill="none" stroke="#6e0014" stroke-width="1" opacity=".75">
+    <rect x="14" y="14" width="1172" height="272"/>
+    <path d="M14 44l30-30M1186 44l-30-30M14 256l30 30M1186 256l-30 30"/>
+    <path d="M22 22h36M22 22v36M1178 22h-36M1178 22v36M22 278h36M22 278v-36M1178 278h-36M1178 278v-36" stroke="#b3001e"/>
   </g>
 
-  <!-- fluorescent tubes -->
-  <g>
-    <rect x="390" y="16" width="170" height="4" rx="2" fill="#fff" opacity=".5" filter="url(#soft)"/>
-    <rect x="390" y="16" width="170" height="3" rx="1.5" fill="#f5f5f5" opacity=".7"/>
-    <rect x="640" y="16" width="170" height="4" rx="2" fill="#fff" opacity=".5" filter="url(#soft)">
-      <animate attributeName="opacity" values=".5;.5;.1;.5;.15;.5;.5" keyTimes="0;.88;.9;.92;.94;.96;1" dur="7s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="640" y="16" width="170" height="3" rx="1.5" fill="#f5f5f5" opacity=".7">
-      <animate attributeName="opacity" values=".7;.7;.15;.7;.2;.7;.7" keyTimes="0;.88;.9;.92;.94;.96;1" dur="7s" repeatCount="indefinite"/>
-    </rect>
+  <!-- left: cursed IC die package + gothic arch -->
+  <g opacity=".22" fill="none" stroke="#d91636">
+    <path d="M52 250V116Q52 54 135 34Q218 54 218 116V250" stroke-width="1.1"/>
+    <rect x="75" y="96" width="120" height="108" stroke-width="1.2"/>
+    <rect x="97" y="118" width="76" height="64" stroke-width=".9"/>
+    <path d="M97 118l76 64M173 118l-76 64" stroke-width=".6" opacity=".6"/>
+    <path d="M75 118H45M75 140H45M75 162H45M75 184H45M195 118h30M195 140h30M195 162h30M195 184h30M105 96V70M135 96V70M165 96V70M105 204v26M135 204v26M165 204v26"/>
   </g>
 
-  <!-- haze -->
-  <ellipse cx="600" cy="126" rx="320" ry="62" fill="#fff" opacity=".16" filter="url(#haze)"/>
+  <!-- right: crimson silicon wafer & eclipse sigil -->
+  <g opacity=".22">
+    <rect x="965" y="50" width="200" height="200" fill="url(#die)" clip-path="url(#wafer)"/>
+    <circle cx="1065" cy="150" r="96" fill="none" stroke="#d91636" stroke-width="1.3"/>
+    <circle cx="1065" cy="150" r="106" fill="none" stroke="#8b0016" stroke-width=".9" stroke-dasharray="3 5"/>
+    <path d="M1048 246h34" stroke="#ff1e3c" stroke-width="3"/>
+    <path d="M1065 54v-18M1065 246v18M969 150h-18M1161 150h18" stroke="#d91636" stroke-width="1"/>
+  </g>
 
-  <text x="600" y="132" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="56" letter-spacing="6" fill="#f0f0f0" filter="url(#glow)">silicon dreams</text>
-  <text x="600" y="174" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" letter-spacing="4" fill="#9a9a9a">you have been here before</text>
+  <!-- central occult silicon sigil (inverted pentagram + ritual rings) -->
+  <g filter="url(#crimsonGlow)">
+    <g opacity=".36" fill="none" stroke="#dc143c">
+      <circle cx="600" cy="150" r="132" stroke-width=".9" stroke-dasharray="2 6"/>
+      <circle cx="600" cy="150" r="122" stroke-width="1.2"/>
+      <circle cx="600" cy="150" r="112" stroke-width="1.5"/>
+      <circle cx="600" cy="150" r="66" stroke-width=".8" stroke-dasharray="4 4" opacity=".6"/>
+      <!-- outer inverted pentagram -->
+      <polygon points="600,262 534.2,59.4 706.5,184.6 493.5,184.6 665.8,59.4" stroke-width="1.6"/>
+      <!-- inner inverted pentagram -->
+      <polygon points="600,246 543.6,72.3 691.3,179.7 508.7,179.7 656.4,72.3" stroke-width=".85" opacity=".7"/>
+      <animate attributeName="opacity" values=".32;.48;.32" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <!-- crimson circuit vias at pentagram vertices -->
+    <g fill="#ff1e3c" opacity=".65">
+      <circle cx="600" cy="262" r="3"/>
+      <circle cx="534.2" cy="59.4" r="3"/>
+      <circle cx="706.5" cy="184.6" r="3"/>
+      <circle cx="493.5" cy="184.6" r="3"/>
+      <circle cx="665.8" cy="59.4" r="3"/>
+    </g>
+  </g>
 
-  <rect width="1200" height="260" fill="url(#scan)" opacity=".035"/>
-  <rect width="1200" height="260" fill="url(#vig)"/>
+  <!-- flanking gothic lance lines -->
+  <path d="M180 150h220M800 150h220" stroke="url(#blade)" stroke-width="1"/>
+  <path d="M350 150l14-8 14 8-14 8zM822 150l14-8 14 8-14 8z" fill="#dc143c" opacity=".55"/>
+
+  <!-- hellfire ambient haze -->
+  <ellipse cx="600" cy="152" rx="340" ry="64" fill="#9e001b" opacity=".24" filter="url(#haze)"/>
+
+  <!-- rising embers -->
+  <g fill="#ff2a46">
+    <circle cx="430" cy="240" r="1.4" opacity=".5">
+      <animate attributeName="cy" values="260;60" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.75;0" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="260" r="1.1" opacity=".4">
+      <animate attributeName="cy" values="275;80" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.65;0" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="695" cy="250" r="1.5" opacity=".5">
+      <animate attributeName="cy" values="270;50" dur="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.8;0" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="775" cy="235" r="1.2" opacity=".45">
+      <animate attributeName="cy" values="265;75" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.6;0" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- dark backing pill behind title for legibility -->
+  <ellipse cx="600" cy="148" rx="310" ry="54" fill="#060203" opacity=".68" filter="url(#haze)"/>
+
+  <!-- typography (system serif + monospace, no external fonts) -->
+  <g fill="none" stroke="#c8102e" stroke-width="1" opacity=".9">
+    <circle cx="478" cy="38" r="6"/>
+    <polygon points="478,44 474.5,33.1 483.7,39.9 472.3,39.9 481.5,33.1"/>
+    <circle cx="722" cy="38" r="6"/>
+    <polygon points="722,44 718.5,33.1 727.7,39.9 716.3,39.9 725.5,33.1"/>
+  </g>
+  <text x="600" y="42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="6" fill="#c8102e" opacity=".92">SIGIL OF SILICON</text>
+  <text x="600" y="160" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="60" font-weight="700" letter-spacing="10" fill="url(#titleGrad)" filter="url(#textGlow)">SILICON ABYSS</text>
+  <text x="600" y="200" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing="4.5" fill="#b8989e">forged in void · awakened in firmware</text>
+  <text x="600" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="5" fill="#701220">†  ENTER THE CIRCUIT  †</text>
+
+  <rect width="1200" height="300" fill="url(#scan)" opacity=".035"/>
+  <rect width="1200" height="300" fill="url(#vig)"/>
 </svg>

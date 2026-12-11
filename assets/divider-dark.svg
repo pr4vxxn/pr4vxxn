@@ -1,21 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="divider">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" role="img" aria-label="occult circuit divider">
   <defs>
     <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#bdbdbd" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#bdbdbd" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#bdbdbd" stop-opacity="0"/>
+      <stop offset="0" stop-color="#8b0015" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#dc143c" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#ff2a46" stop-opacity="1"/>
+      <stop offset=".58" stop-color="#dc143c" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8b0015" stop-opacity="0"/>
     </linearGradient>
-    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
   </defs>
-  <g fill="none" stroke="url(#fade)" stroke-width="1">
-    <path d="M60 20h420l10-8h60l10 8h20M620 20h20l10 8h60l10-8h420"/>
-    <path d="M300 20l8 8h120M772 28h120l8-8" opacity=".5"/>
+  <g fill="none" stroke="url(#fade)" stroke-width="1.1">
+    <path d="M60 24h404l12-10h68l12 10h22M622 24h22l12 10h68l12-10h404"/>
+    <path d="M290 24l10 10h128M772 34h128l10-10" opacity=".55"/>
+    <path d="M552 24l10-5 10 5-10 5zM628 24l10-5 10 5-10 5z" fill="#8b0015" fill-opacity=".45"/>
   </g>
-  <g fill="#9e9e9e" opacity=".6">
-    <circle cx="308" cy="28" r="1.6"/><circle cx="892" cy="28" r="1.6"/>
-    <circle cx="490" cy="12" r="1.6"/><circle cx="710" cy="12" r="1.6"/>
+  <g fill="#ff1e3c" opacity=".75">
+    <circle cx="300" cy="34" r="1.8"/>
+    <circle cx="900" cy="34" r="1.8"/>
+    <circle cx="476" cy="14" r="1.8"/>
+    <circle cx="724" cy="14" r="1.8"/>
   </g>
-  <circle cx="600" cy="20" r="11" fill="#fff" opacity=".22" filter="url(#glow)"/>
-  <circle cx="600" cy="20" r="7" fill="none" stroke="#e0e0e0" stroke-width="1.2" stroke-dasharray="2 2.4"/>
-  <circle cx="600" cy="20" r="1.8" fill="#e0e0e0"/>
+  <circle cx="600" cy="24" r="16" fill="#dc143c" opacity=".32" filter="url(#glow)">
+    <animate attributeName="opacity" values=".24;.44;.24" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="24" r="17" fill="none" stroke="#8b0015" stroke-width=".9" stroke-dasharray="2 3"/>
+  <circle cx="600" cy="24" r="13.5" fill="#090204" stroke="#dc143c" stroke-width="1.2"/>
+  <polygon points="600,37 592.4,13.5 612.4,28 587.6,28 607.6,13.5" fill="none" stroke="#ff2a46" stroke-width="1.15"/>
 </svg>

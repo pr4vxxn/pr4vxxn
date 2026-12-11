@@ -1,39 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="footer. an empty hallway with a light at the end">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="footer. gothic corridor leading into a crimson sigil">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d4d4d4"/>
-      <stop offset=".3" stop-color="#e2e2e2"/>
-      <stop offset="1" stop-color="#f7f7f7"/>
+      <stop offset="0" stop-color="#d4c3c7"/>
+      <stop offset=".35" stop-color="#e5d9dc"/>
+      <stop offset="1" stop-color="#f5eef0"/>
     </linearGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#000" stop-opacity="0"/>
-      <stop offset=".35" stop-color="#000" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#000" stop-opacity=".05"/>
+      <stop offset="0" stop-color="#7a0014" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#8b0015" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#5c0010" stop-opacity=".08"/>
     </linearGradient>
-    <radialGradient id="vig" cx=".5" cy=".3" r=".75">
-      <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#fff" stop-opacity=".85"/>
+    <radialGradient id="rift" cx=".5" cy=".34" r=".36">
+      <stop offset="0" stop-color="#a8001a" stop-opacity=".22"/>
+      <stop offset=".45" stop-color="#7a0014" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000"/></pattern>
-    <filter id="haze" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="18"/></filter>
-    <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+    <radialGradient id="vig" cx=".5" cy=".35" r=".74">
+      <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3a1920" stop-opacity=".35"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#2b070d"/>
+    </pattern>
+    <filter id="haze" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
   </defs>
-  <rect width="1200" height="160" fill="url(#bg)"/>
 
-  <!-- receding floor -->
-  <g fill="none" stroke="url(#floor)" stroke-width="1">
-    <path d="M600 34L-600 160M600 34L-300 160M600 34L0 160M600 34L300 160M600 34L450 160M600 34L600 160M600 34L750 160M600 34L900 160M600 34L1200 160M600 34L1500 160M600 34L1800 160"/>
-    <path d="M0 38H1200M0 44H1200M0 53H1200M0 66H1200M0 83H1200M0 104H1200M0 130H1200"/>
+  <rect width="1200" height="190" fill="url(#bg)"/>
+  <rect width="1200" height="190" fill="url(#rift)"/>
+
+  <g fill="none" stroke="#7a0014" opacity=".32">
+    <path d="M110 190V40Q110 0 600 0Q1090 0 1090 40V190" stroke-width="1.3"/>
+    <path d="M270 190V60Q270 12 600 12Q930 12 930 60V190" stroke-width="1.1"/>
+    <path d="M415 190V72Q415 22 600 22Q785 22 785 72V190" stroke-width="1"/>
+    <path d="M510 190V82Q510 30 600 30Q690 30 690 82V190" stroke-width="1"/>
   </g>
-  <path d="M0 34H1200" stroke="#000" stroke-opacity=".08"/>
 
-  <!-- the light at the end -->
-  <ellipse cx="600" cy="26" rx="70" ry="22" fill="#fff" opacity=".9" filter="url(#haze)"/>
-  <rect x="592" y="14" width="16" height="20" fill="#fff" filter="url(#soft)"/>
-  <rect x="594" y="16" width="12" height="18" fill="#fff" stroke="#bdbdbd" stroke-width=".6">
-    <animate attributeName="fill" values="#fff;#fff;#d6d6d6;#fff;#fff" keyTimes="0;.9;.92;.95;1" dur="9s" repeatCount="indefinite"/>
-  </rect>
+  <g fill="none" stroke="url(#floor)" stroke-width="1">
+    <path d="M600 84L-500 190M600 84L-220 190M600 84L40 190M600 84L300 190M600 84L460 190M600 84L600 190M600 84L740 190M600 84L900 190M600 84L1160 190M600 84L1420 190M600 84L1700 190"/>
+    <path d="M0 90H1200M0 98H1200M0 109H1200M0 123H1200M0 140H1200M0 162H1200"/>
+  </g>
+  <path d="M0 84H1200" stroke="#8b0015" stroke-opacity=".2"/>
 
-  <rect width="1200" height="160" fill="url(#scan)" opacity=".02"/>
-  <rect width="1200" height="160" fill="url(#vig)"/>
+  <ellipse cx="600" cy="58" rx="95" ry="34" fill="#9e0019" opacity=".2" filter="url(#haze)"/>
+  <path d="M562 84V52Q562 24 600 16Q638 24 638 52V84Z" fill="#efe4e7" stroke="#8b0015" stroke-width="1.2"/>
+  <circle cx="600" cy="56" r="26" fill="none" stroke="#8b0015" stroke-width="1.1" opacity=".7"/>
+  <polygon points="600,82 584.7,35 624.7,64 575.3,64 615.3,35" fill="none" stroke="#7a0014" stroke-width="1.35">
+    <animate attributeName="opacity" values=".6;1;.6" dur="5s" repeatCount="indefinite"/>
+  </polygon>
+
+  <g fill="none" stroke="#6e0012" stroke-width=".95" opacity=".88">
+    <circle cx="408" cy="168" r="5.5"/>
+    <polygon points="408,173.5 404.8,163.5 413.2,169.7 402.8,169.7 411.2,163.5"/>
+    <circle cx="792" cy="168" r="5.5"/>
+    <polygon points="792,173.5 788.8,163.5 797.2,169.7 786.8,169.7 795.2,163.5"/>
+  </g>
+  <text x="600" y="172" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="5" fill="#6e0012">THE SIGNAL BURNS IN THE ABYSS</text>
+
+  <rect width="1200" height="190" fill="url(#scan)" opacity=".02"/>
+  <rect width="1200" height="190" fill="url(#vig)"/>
 </svg>
