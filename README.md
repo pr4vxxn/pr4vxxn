@@ -9,7 +9,7 @@
 <a href="https://git.io/typing-svg">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=FF1A35&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+ECE+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=8B0015&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+ECE+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=8B0015&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=DC143C&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+ECE+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage" alt="666 · R. Praveen Surya · ECE · forged in darkness · bound in firmware">
   </picture>
 </a>
