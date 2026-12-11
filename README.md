@@ -15,10 +15,10 @@
 </a>
 
 ```text
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-▓  †  the altar hums. the silicon bleeds.  †  ▓
-▓     a daemon wakes inside the machine.      ▓
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+╔═════════════════════════════════════════════╗
+║  †  the altar hums. the silicon bleeds.  †  ║
+║     a daemon wakes inside the machine.      ║
+╚═════════════════════════════════════════════╝
 ```
 
 </div>
@@ -42,6 +42,7 @@ wandering : edge ai / neuromorphic computing / vlsi / embedded / iot / energy st
 ```
 
 I build small things that sense, decide and act, and I write about the materials that might power them next.
+
 *Somewhere between a transistor and a curse, there is an abyss. I forge things there.*
 
 <picture>
@@ -144,7 +145,7 @@ domains : Edge AI · Neuromorphic Computing · VLSI Design · Embedded Systems
 <br/>
 
 ```text
-▓ if you are reading this, the daemon is still running ▓
+†  if you are reading this, the daemon is still running  †
 ```
 
 <picture>
