@@ -32,7 +32,7 @@
 ## ⛧ 666 · the vessel
 
 ```text
-name      : R. Praveen Surya (Surya)
+name      : R. Praveen Surya 
 studying  : B.E. Electronics & Communication Engineering
 college   : Chennai Institute of Technology, Chennai
 batch     : 2024 - 2028
