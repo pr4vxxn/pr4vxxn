@@ -1,31 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48" role="img" aria-label="occult circuit divider">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="666 satanic pentagram divider">
   <defs>
     <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#8b0015" stop-opacity="0"/>
-      <stop offset=".42" stop-color="#dc143c" stop-opacity=".85"/>
+      <stop offset=".38" stop-color="#dc143c" stop-opacity=".85"/>
       <stop offset=".5" stop-color="#ff2a46" stop-opacity="1"/>
-      <stop offset=".58" stop-color="#dc143c" stop-opacity=".85"/>
+      <stop offset=".62" stop-color="#dc143c" stop-opacity=".85"/>
       <stop offset="1" stop-color="#8b0015" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
       <feGaussianBlur stdDeviation="5.5"/>
     </filter>
   </defs>
-  <g fill="none" stroke="url(#fade)" stroke-width="1.1">
-    <path d="M60 24h404l12-10h68l12 10h22M622 24h22l12 10h68l12-10h404"/>
-    <path d="M290 24l10 10h128M772 34h128l10-10" opacity=".55"/>
-    <path d="M552 24l10-5 10 5-10 5zM628 24l10-5 10 5-10 5z" fill="#8b0015" fill-opacity=".45"/>
+  <g fill="none" stroke="url(#fade)" stroke-width="1.2">
+    <path d="M50 27h390l14-11h34M712 16h34l14 11h390"/>
+    <path d="M260 27l12 11h140M788 38h140l12-11" opacity=".55"/>
+    <path d="M538 27h38M624 27h38" stroke-width="1.4"/>
+    <path d="M554 27l10-6 10 6-10 6zM626 27l10-6 10 6-10 6z" fill="#8b0015" fill-opacity=".6"/>
   </g>
-  <g fill="#ff1e3c" opacity=".75">
-    <circle cx="300" cy="34" r="1.8"/>
-    <circle cx="900" cy="34" r="1.8"/>
-    <circle cx="476" cy="14" r="1.8"/>
-    <circle cx="724" cy="14" r="1.8"/>
-  </g>
-  <circle cx="600" cy="24" r="16" fill="#dc143c" opacity=".32" filter="url(#glow)">
-    <animate attributeName="opacity" values=".24;.44;.24" dur="4.5s" repeatCount="indefinite"/>
+  <!-- blinking 666 seals flanking the pentagram -->
+  <text x="506" y="31" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="3" fill="#ff1a35">666
+    <animate attributeName="opacity" values=".95;.95;.12;.95;.2;.95" keyTimes="0;.42;.46;.5;.54;1" dur="4s" repeatCount="indefinite"/>
+  </text>
+  <text x="694" y="31" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="3" fill="#ff1a35">666
+    <animate attributeName="opacity" values=".95;.15;.95;.95;.1;.95" keyTimes="0;.18;.22;.74;.78;1" dur="4s" repeatCount="indefinite"/>
+  </text>
+  <!-- central glowing inverted pentagram -->
+  <circle cx="600" cy="27" r="18" fill="#dc143c" opacity=".36" filter="url(#glow)">
+    <animate attributeName="opacity" values=".24;.52;.24" dur="3.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="600" cy="24" r="17" fill="none" stroke="#8b0015" stroke-width=".9" stroke-dasharray="2 3"/>
-  <circle cx="600" cy="24" r="13.5" fill="#090204" stroke="#dc143c" stroke-width="1.2"/>
-  <polygon points="600,37 592.4,13.5 612.4,28 587.6,28 607.6,13.5" fill="none" stroke="#ff2a46" stroke-width="1.15"/>
+  <circle cx="600" cy="27" r="20" fill="none" stroke="#8b0015" stroke-width=".95" stroke-dasharray="2 3"/>
+  <circle cx="600" cy="27" r="15.5" fill="#090103" stroke="#ff1a35" stroke-width="1.3"/>
+  <polygon points="600,42 591.2,14.9 614.3,31.6 585.7,31.6 608.8,14.9" fill="none" stroke="#ff3352" stroke-width="1.25"/>
 </svg>

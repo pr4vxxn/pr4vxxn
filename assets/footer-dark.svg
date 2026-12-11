@@ -1,83 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="footer. obsidian cathedral corridor leading into a crimson abyssal sigil">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="666. infernal obsidian cathedral portal with glowing inverted pentagram">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#170307"/>
-      <stop offset=".35" stop-color="#0d0204"/>
-      <stop offset="1" stop-color="#030102"/>
+      <stop offset="0" stop-color="#1d0207"/>
+      <stop offset=".38" stop-color="#0d0104"/>
+      <stop offset="1" stop-color="#020001"/>
     </linearGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ff1e3c" stop-opacity="0"/>
-      <stop offset=".35" stop-color="#dc143c" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#8b0015" stop-opacity=".12"/>
+      <stop offset="0" stop-color="#ff1a35" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#dc143c" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#8b0015" stop-opacity=".14"/>
     </linearGradient>
-    <radialGradient id="rift" cx=".5" cy=".34" r=".36">
-      <stop offset="0" stop-color="#ff1e3c" stop-opacity=".42"/>
-      <stop offset=".4" stop-color="#8b0015" stop-opacity=".2"/>
+    <radialGradient id="rift" cx=".5" cy=".36" r=".4">
+      <stop offset="0" stop-color="#ff1a35" stop-opacity=".52"/>
+      <stop offset=".42" stop-color="#990018" stop-opacity=".24"/>
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="vig" cx=".5" cy=".35" r=".72">
+    <radialGradient id="vig" cx=".5" cy=".38" r=".74">
       <stop offset=".42" stop-color="#000" stop-opacity="0"/>
       <stop offset="1" stop-color="#000" stop-opacity=".94"/>
     </radialGradient>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#ff1e3c"/>
+      <rect width="4" height="1" fill="#ff1a35"/>
     </pattern>
     <filter id="haze" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="20"/>
+      <feGaussianBlur stdDeviation="24"/>
     </filter>
     <filter id="soft" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="3.5"/>
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <rect width="1200" height="190" fill="url(#bg)"/>
-  <rect width="1200" height="190" fill="url(#rift)"/>
+  <rect width="1200" height="230" fill="url(#bg)"/>
+  <rect width="1200" height="230" fill="url(#rift)"/>
 
-  <!-- receding gothic arches -->
-  <g fill="none" stroke="#6e0012" opacity=".45">
-    <path d="M110 190V40Q110 0 600 0Q1090 0 1090 40V190" stroke-width="1.3"/>
-    <path d="M270 190V60Q270 12 600 12Q930 12 930 60V190" stroke-width="1.1"/>
-    <path d="M415 190V72Q415 22 600 22Q785 22 785 72V190" stroke-width="1"/>
-    <path d="M510 190V82Q510 30 600 30Q690 30 690 82V190" stroke-width="1"/>
+  <!-- receding jagged cathedral arches -->
+  <g fill="none" stroke="#7a0014" opacity=".52">
+    <path d="M90 230V45Q90 0 600 0Q1110 0 1110 45V230" stroke-width="1.5"/>
+    <path d="M250 230V68Q250 12 600 12Q950 12 950 68V230" stroke-width="1.2"/>
+    <path d="M395 230V84Q395 24 600 24Q805 24 805 84V230" stroke-width="1.1"/>
+    <path d="M495 230V96Q495 34 600 34Q705 34 705 96V230" stroke-width="1.1"/>
   </g>
 
-  <!-- receding crimson circuit floor -->
+  <!-- flanking inverted crosses along the nave -->
+  <g fill="none" stroke="#c8102e" stroke-width="1.8" opacity=".48">
+    <path d="M310 110v72M290 162h40"/>
+    <path d="M890 110v72M870 162h40"/>
+    <path d="M445 104v48M432 138h26" opacity=".7"/>
+    <path d="M755 104v48M742 138h26" opacity=".7"/>
+  </g>
+
+  <!-- receding infernal floor grid -->
   <g fill="none" stroke="url(#floor)" stroke-width="1">
-    <path d="M600 84L-500 190M600 84L-220 190M600 84L40 190M600 84L300 190M600 84L460 190M600 84L600 190M600 84L740 190M600 84L900 190M600 84L1160 190M600 84L1420 190M600 84L1700 190"/>
-    <path d="M0 90H1200M0 98H1200M0 109H1200M0 123H1200M0 140H1200M0 162H1200"/>
+    <path d="M600 108L-500 230M600 108L-220 230M600 108L40 230M600 108L300 230M600 108L460 230M600 108L600 230M600 108L740 230M600 108L900 230M600 108L1160 230M600 108L1420 230M600 108L1700 230"/>
+    <path d="M0 115H1200M0 124H1200M0 137H1200M0 153H1200M0 173H1200M0 198H1200"/>
   </g>
-  <path d="M0 84H1200" stroke="#dc143c" stroke-opacity=".22"/>
+  <path d="M0 108H1200" stroke="#ff1a35" stroke-opacity=".28"/>
 
-  <!-- crimson portal & hovering inverted pentagram -->
-  <ellipse cx="600" cy="58" rx="95" ry="34" fill="#c80022" opacity=".32" filter="url(#haze)"/>
-  <path d="M562 84V52Q562 24 600 16Q638 24 638 52V84Z" fill="#2a0008" stroke="#dc143c" stroke-width="1.2" opacity=".9"/>
+  <!-- blazing crimson hellgate & hovering pentagram -->
+  <ellipse cx="600" cy="74" rx="125" ry="44" fill="#d40024" opacity=".4" filter="url(#haze)">
+    <animate attributeName="opacity" values=".3;.52;.3" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+  <path d="M550 108V66Q550 28 600 16Q650 28 650 66V108Z" fill="#2b0008" stroke="#ff1a35" stroke-width="1.5"/>
   <g filter="url(#soft)">
-    <circle cx="600" cy="56" r="26" fill="none" stroke="#ff1e3c" stroke-width="1.1" opacity=".75"/>
-    <polygon points="600,82 584.7,35 624.7,64 575.3,64 615.3,35" fill="none" stroke="#ff3352" stroke-width="1.35">
-      <animate attributeName="opacity" values=".55;1;.55" dur="5s" repeatCount="indefinite"/>
+    <circle cx="600" cy="70" r="34" fill="none" stroke="#ff1a35" stroke-width="1.3" opacity=".85"/>
+    <polygon points="600,104 580,42.5 632.3,80.5 567.7,80.5 620,42.5" fill="none" stroke="#ff3858" stroke-width="1.6">
+      <animate attributeName="opacity" values=".55;1;.55" dur="4.2s" repeatCount="indefinite"/>
     </polygon>
   </g>
 
-  <!-- rising sparks -->
+  <!-- rising hellfire embers -->
   <g fill="#ff2a46">
-    <circle cx="545" cy="140" r="1.2">
-      <animate attributeName="cy" values="165;25" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;.75;0" dur="7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="655" cy="150" r="1.4">
-      <animate attributeName="cy" values="170;30" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;.8;0" dur="6s" repeatCount="indefinite"/>
-    </circle>
+    <circle cx="515" cy="180" r="1.4"><animate attributeName="cy" values="215;25" dur="6.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.85;0" dur="6.2s" repeatCount="indefinite"/></circle>
+    <circle cx="575" cy="195" r="1.2"><animate attributeName="cy" values="220;30" dur="5.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="5.1s" repeatCount="indefinite"/></circle>
+    <circle cx="635" cy="185" r="1.5"><animate attributeName="cy" values="220;20" dur="5.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="5.8s" repeatCount="indefinite"/></circle>
+    <circle cx="690" cy="175" r="1.3"><animate attributeName="cy" values="215;35" dur="6.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.75;0" dur="6.8s" repeatCount="indefinite"/></circle>
   </g>
 
-  <rect width="1200" height="190" fill="url(#scan)" opacity=".035"/>
-  <rect width="1200" height="190" fill="url(#vig)"/>
+  <rect width="1200" height="230" fill="url(#scan)" opacity=".04"/>
+  <rect width="1200" height="230" fill="url(#vig)"/>
 
-  <g fill="none" stroke="#dc143c" stroke-width="1" opacity=".95">
-    <circle cx="408" cy="168" r="5.5"/>
-    <polygon points="408,173.5 404.8,163.5 413.2,169.7 402.8,169.7 411.2,163.5"/>
-    <circle cx="792" cy="168" r="5.5"/>
-    <polygon points="792,173.5 788.8,163.5 797.2,169.7 786.8,169.7 795.2,163.5"/>
+  <!-- blinking 666 inside the portal + bottom ritual inscription -->
+  <text x="600" y="75" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" letter-spacing="3" fill="#fff0f2" filter="url(#soft)">666
+    <animate attributeName="opacity" values="1;1;.1;1;.15;1" keyTimes="0;.4;.43;.46;.49;1" dur="3.4s" repeatCount="indefinite"/>
+  </text>
+
+  <g fill="none" stroke="#ff1a35" stroke-width="1" opacity=".95">
+    <circle cx="385" cy="204" r="6"/>
+    <polygon points="385,210 381.5,199.1 390.7,205.9 379.3,205.9 388.5,199.1"/>
+    <circle cx="815" cy="204" r="6"/>
+    <polygon points="815,210 811.5,199.1 820.7,205.9 809.3,205.9 818.5,199.1"/>
   </g>
-  <text x="600" y="172" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="5" fill="#d91e3c" opacity=".95">THE SIGNAL BURNS IN THE ABYSS</text>
+  <text x="600" y="208" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="5" fill="#ff2a46">666  †  THE GATE REMAINS OPEN  †  666
+    <animate attributeName="opacity" values=".95;.95;.3;.95;.4;.95" keyTimes="0;.6;.63;.66;.69;1" dur="4.6s" repeatCount="indefinite"/>
+  </text>
 </svg>

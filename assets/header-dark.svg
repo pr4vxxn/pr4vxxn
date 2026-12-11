@@ -1,65 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="SILICON ABYSS. forged in void, awakened in firmware">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="666. R. PRAVEEN SURYA. infernal architect, bound in darkness">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#040203"/>
-      <stop offset=".55" stop-color="#0d0306"/>
-      <stop offset="1" stop-color="#1c0409"/>
+      <stop offset="0" stop-color="#020001"/>
+      <stop offset=".45" stop-color="#0b0104"/>
+      <stop offset=".82" stop-color="#1f0208"/>
+      <stop offset="1" stop-color="#38030c"/>
     </linearGradient>
-    <radialGradient id="abyss" cx=".5" cy=".52" r=".55">
-      <stop offset="0" stop-color="#8f0018" stop-opacity=".42"/>
-      <stop offset=".45" stop-color="#3a000b" stop-opacity=".22"/>
+    <radialGradient id="hellfire" cx=".5" cy=".58" r=".55">
+      <stop offset="0" stop-color="#cc001f" stop-opacity=".5"/>
+      <stop offset=".42" stop-color="#6b0012" stop-opacity=".28"/>
+      <stop offset=".78" stop-color="#220006" stop-opacity=".1"/>
       <stop offset="1" stop-color="#000" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="vig" cx=".5" cy=".5" r=".72">
-      <stop offset=".45" stop-color="#000" stop-opacity="0"/>
+    <radialGradient id="bloodMoon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff1a35" stop-opacity=".35"/>
+      <stop offset=".55" stop-color="#990018" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".74">
+      <stop offset=".42" stop-color="#000" stop-opacity="0"/>
       <stop offset="1" stop-color="#000" stop-opacity=".92"/>
     </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4f5"/>
+      <stop offset=".55" stop-color="#e5cdd1"/>
+      <stop offset=".85" stop-color="#cf4057"/>
+      <stop offset="1" stop-color="#8f0a20"/>
+    </linearGradient>
     <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#dc143c" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#dc143c" stop-opacity=".75"/>
-      <stop offset="1" stop-color="#dc143c" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff1a35" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff1a35" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff1a35" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f7ecee"/>
-      <stop offset=".68" stop-color="#d8c3c7"/>
-      <stop offset="1" stop-color="#a83244"/>
+    <linearGradient id="drip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b0015"/>
+      <stop offset="1" stop-color="#3b0009" stop-opacity=".2"/>
     </linearGradient>
-    <pattern id="trace" width="160" height="120" patternUnits="userSpaceOnUse">
-      <g fill="none" stroke="#c8102e" stroke-width="1">
-        <path d="M0 20h46l18 18h96"/>
-        <path d="M24 120V84l18-18h34l12-12V0"/>
-        <path d="M160 92h-36l-16 16v12"/>
-        <path d="M0 74h14l10 10h26"/>
-        <path d="M118 0v22l14 14v30"/>
-      </g>
-      <g fill="#ff1e3c">
-        <circle cx="46" cy="20" r="2"/>
-        <circle cx="76" cy="66" r="2"/>
-        <circle cx="124" cy="92" r="2"/>
-        <circle cx="50" cy="84" r="2"/>
-        <circle cx="132" cy="66" r="2"/>
-      </g>
-    </pattern>
-    <pattern id="die" width="16" height="16" patternUnits="userSpaceOnUse">
-      <rect x=".5" y=".5" width="15" height="15" fill="none" stroke="#c8102e" stroke-width=".65"/>
-    </pattern>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#ff1e3c"/>
+      <rect width="4" height="1" fill="#ff1a35"/>
     </pattern>
-    <clipPath id="wafer"><circle cx="1065" cy="150" r="96"/></clipPath>
     <filter id="haze" x="-40%" y="-60%" width="180%" height="220%">
-      <feGaussianBlur stdDeviation="28"/>
+      <feGaussianBlur stdDeviation="30"/>
     </filter>
     <filter id="crimsonGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
       <feMerge>
         <feMergeNode in="b"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="textGlow" x="-15%" y="-40%" width="130%" height="180%">
+    <filter id="fireText" x="-20%" y="-45%" width="140%" height="190%">
+      <feGaussianBlur stdDeviation="6" result="b1"/>
+      <feColorMatrix in="b1" type="matrix" values="0 0 0 0 0.95  0 0 0 0 0.03  0 0 0 0 0.12  0 0 0 1 0" result="r1"/>
+      <feGaussianBlur stdDeviation="2" in="SourceGraphic" result="b2"/>
+      <feColorMatrix in="b2" type="matrix" values="0 0 0 0 1  0 0 0 0 0.12  0 0 0 0 0.22  0 0 0 0.95 0" result="r2"/>
+      <feMerge>
+        <feMergeNode in="r1"/>
+        <feMergeNode in="r2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="blinkGlow" x="-40%" y="-60%" width="180%" height="220%">
       <feGaussianBlur stdDeviation="4.5" result="b"/>
-      <feColorMatrix in="b" type="matrix" values="0 0 0 0 0.85  0 0 0 0 0.04  0 0 0 0 0.14  0 0 0 0.95 0" result="r"/>
+      <feColorMatrix in="b" type="matrix" values="0 0 0 0 1  0 0 0 0 0.05  0 0 0 0 0.16  0 0 0 1 0" result="r"/>
       <feMerge>
         <feMergeNode in="r"/>
         <feMergeNode in="SourceGraphic"/>
@@ -67,101 +70,126 @@
     </filter>
   </defs>
 
-  <!-- abyss backdrop & circuit veins -->
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#trace)" opacity=".14"/>
-  <rect width="1200" height="300" fill="url(#abyss)"/>
+  <!-- abyssal sky & hellfire rise -->
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#hellfire)"/>
+  <circle cx="600" cy="180" r="175" fill="url(#bloodMoon)"/>
 
-  <!-- gothic outer frame & corner thorns -->
-  <g fill="none" stroke="#6e0014" stroke-width="1" opacity=".75">
-    <rect x="14" y="14" width="1172" height="272"/>
-    <path d="M14 44l30-30M1186 44l-30-30M14 256l30 30M1186 256l-30 30"/>
-    <path d="M22 22h36M22 22v36M1178 22h-36M1178 22v36M22 278h36M22 278v-36M1178 278h-36M1178 278v-36" stroke="#b3001e"/>
+  <!-- gothic cathedral silhouettes & barbed spires on left and right -->
+  <g fill="#080103" stroke="#5c0010" stroke-width="1" opacity=".88">
+    <path d="M0 360V120l26-64 26 64v240zM52 360V170l22-52 22 52v190zM96 360V210l18-40 18 40v150z"/>
+    <path d="M1200 360V120l-26-64-26 64v240zM1148 360V170l-22-52-22 52v190zM1104 360V210l-18-40-18 40v150z"/>
+  </g>
+  <g fill="none" stroke="#8b0016" stroke-width=".9" opacity=".35">
+    <path d="M150 360V145Q150 60 245 36Q340 60 340 145V360"/>
+    <path d="M860 360V145Q860 60 955 36Q1050 60 1050 145V360"/>
+    <path d="M180 360V160Q180 90 245 70Q310 90 310 160V360" stroke-dasharray="4 4"/>
+    <path d="M890 360V160Q890 90 955 70Q1020 90 1020 160V360" stroke-dasharray="4 4"/>
   </g>
 
-  <!-- left: cursed IC die package + gothic arch -->
-  <g opacity=".22" fill="none" stroke="#d91636">
-    <path d="M52 250V116Q52 54 135 34Q218 54 218 116V250" stroke-width="1.1"/>
-    <rect x="75" y="96" width="120" height="108" stroke-width="1.2"/>
-    <rect x="97" y="118" width="76" height="64" stroke-width=".9"/>
-    <path d="M97 118l76 64M173 118l-76 64" stroke-width=".6" opacity=".6"/>
-    <path d="M75 118H45M75 140H45M75 162H45M75 184H45M195 118h30M195 140h30M195 162h30M195 184h30M105 96V70M135 96V70M165 96V70M105 204v26M135 204v26M165 204v26"/>
+  <!-- blood drips along top gothic frame -->
+  <g fill="url(#drip)" opacity=".65">
+    <path d="M0 0h1200v12c-30 0-34 38-40 38s-10-38-36-38c-50 0-54 22-60 22s-10-22-54-22c-90 0-96 44-102 44s-12-44-78-44c-140 0-146 28-152 28s-12-28-156-28c-140 0-146 30-152 30s-12-30-80-30c-68 0-72 48-78 48s-10-48-58-48c-44 0-48 24-54 24s-10-24-40-24c-32 0-36 36-42 36s-10-36-18-36z"/>
   </g>
 
-  <!-- right: crimson silicon wafer & eclipse sigil -->
-  <g opacity=".22">
-    <rect x="965" y="50" width="200" height="200" fill="url(#die)" clip-path="url(#wafer)"/>
-    <circle cx="1065" cy="150" r="96" fill="none" stroke="#d91636" stroke-width="1.3"/>
-    <circle cx="1065" cy="150" r="106" fill="none" stroke="#8b0016" stroke-width=".9" stroke-dasharray="3 5"/>
-    <path d="M1048 246h34" stroke="#ff1e3c" stroke-width="3"/>
-    <path d="M1065 54v-18M1065 246v18M969 150h-18M1161 150h18" stroke="#d91636" stroke-width="1"/>
+  <!-- gothic razor border & corner sigils -->
+  <g fill="none" stroke="#7a0014" stroke-width="1.1" opacity=".8">
+    <rect x="14" y="14" width="1172" height="332"/>
+    <rect x="20" y="20" width="1160" height="320" stroke="#42000b" stroke-width=".8"/>
+    <path d="M14 52l38-38M1186 52l-38-38M14 308l38 38M1186 308l-38 38" stroke="#c8102e"/>
+    <path d="M26 26h44M26 26v44M1174 26h-44M1174 26v44M26 334h44M26 334v-44M1174 334h-44M1174 334v-44" stroke="#ff1a35" opacity=".75"/>
   </g>
 
-  <!-- central occult silicon sigil (inverted pentagram + ritual rings) -->
+  <!-- left & right demonic horned inverted-cross crests -->
+  <g opacity=".55" fill="none" stroke="#dc143c" stroke-width="1.4" filter="url(#crimsonGlow)">
+    <!-- left crest -->
+    <path d="M245 104v136M212 204h66" stroke-width="2.2"/>
+    <path d="M196 150C186 116 206 86 226 76C214 96 210 116 218 136"/>
+    <path d="M294 150C304 116 284 86 264 76C276 96 280 116 272 136"/>
+    <circle cx="245" cy="176" r="56" stroke-dasharray="3 5" stroke-width="1" opacity=".6"/>
+    <!-- right crest -->
+    <path d="M955 104v136M922 204h66" stroke-width="2.2"/>
+    <path d="M906 150C896 116 916 86 936 76C924 96 920 116 928 136"/>
+    <path d="M1004 150C1014 116 994 86 974 76C986 96 990 116 982 136"/>
+    <circle cx="955" cy="176" r="56" stroke-dasharray="3 5" stroke-width="1" opacity=".6"/>
+  </g>
+
+  <!-- central colossal inverted pentagram summoning seal -->
   <g filter="url(#crimsonGlow)">
-    <g opacity=".36" fill="none" stroke="#dc143c">
-      <circle cx="600" cy="150" r="132" stroke-width=".9" stroke-dasharray="2 6"/>
-      <circle cx="600" cy="150" r="122" stroke-width="1.2"/>
-      <circle cx="600" cy="150" r="112" stroke-width="1.5"/>
-      <circle cx="600" cy="150" r="66" stroke-width=".8" stroke-dasharray="4 4" opacity=".6"/>
-      <!-- outer inverted pentagram -->
-      <polygon points="600,262 534.2,59.4 706.5,184.6 493.5,184.6 665.8,59.4" stroke-width="1.6"/>
-      <!-- inner inverted pentagram -->
-      <polygon points="600,246 543.6,72.3 691.3,179.7 508.7,179.7 656.4,72.3" stroke-width=".85" opacity=".7"/>
-      <animate attributeName="opacity" values=".32;.48;.32" dur="6s" repeatCount="indefinite"/>
+    <g fill="none" stroke="#ff1a35" opacity=".46">
+      <circle cx="600" cy="180" r="154" stroke-width="1" stroke-dasharray="2 7"/>
+      <circle cx="600" cy="180" r="144" stroke-width="1.4"/>
+      <circle cx="600" cy="180" r="132" stroke-width="2"/>
+      <circle cx="600" cy="180" r="78" stroke-width=".9" stroke-dasharray="5 4" opacity=".65"/>
+      <!-- radial ritual ticks -->
+      <path d="M600 26v14M600 320v14M446 180h14M740 180h14M491 71l10 10M699 279l10 10M709 71l-10 10M501 279l-10 10" stroke-width="1.3"/>
+      <!-- outer inverted pentagram R=132 -->
+      <polygon points="600,312 522.4,73.2 725.5,220.8 474.5,220.8 677.6,73.2" stroke-width="2.1"/>
+      <!-- inner inverted pentagram R=116 -->
+      <polygon points="600,296 531.8,86.2 710.3,215.8 489.7,215.8 668.2,86.2" stroke-width="1" opacity=".75"/>
+      <animate attributeName="opacity" values=".38;.62;.38" dur="4.5s" repeatCount="indefinite"/>
     </g>
-    <!-- crimson circuit vias at pentagram vertices -->
-    <g fill="#ff1e3c" opacity=".65">
-      <circle cx="600" cy="262" r="3"/>
-      <circle cx="534.2" cy="59.4" r="3"/>
-      <circle cx="706.5" cy="184.6" r="3"/>
-      <circle cx="493.5" cy="184.6" r="3"/>
-      <circle cx="665.8" cy="59.4" r="3"/>
+    <!-- glowing blood vertices -->
+    <g fill="#ff2a46" opacity=".85">
+      <circle cx="600" cy="312" r="3.5"/>
+      <circle cx="522.4" cy="73.2" r="3.5"/>
+      <circle cx="725.5" cy="220.8" r="3.5"/>
+      <circle cx="474.5" cy="220.8" r="3.5"/>
+      <circle cx="677.6" cy="73.2" r="3.5"/>
     </g>
   </g>
 
-  <!-- flanking gothic lance lines -->
-  <path d="M180 150h220M800 150h220" stroke="url(#blade)" stroke-width="1"/>
-  <path d="M350 150l14-8 14 8-14 8zM822 150l14-8 14 8-14 8z" fill="#dc143c" opacity=".55"/>
+  <!-- flanking crimson spear rays -->
+  <path d="M120 180h260M820 180h260" stroke="url(#blade)" stroke-width="1.2"/>
+  <path d="M330 180l18-9 18 9-18 9zM834 180l18-9 18 9-18 9z" fill="#ff1a35" opacity=".65"/>
 
-  <!-- hellfire ambient haze -->
-  <ellipse cx="600" cy="152" rx="340" ry="64" fill="#9e001b" opacity=".24" filter="url(#haze)"/>
-
-  <!-- rising embers -->
+  <!-- hellfire glow & rising embers -->
+  <ellipse cx="600" cy="335" rx="460" ry="70" fill="#c80022" opacity=".32" filter="url(#haze)">
+    <animate attributeName="opacity" values=".24;.44;.24" dur="3.8s" repeatCount="indefinite"/>
+  </ellipse>
   <g fill="#ff2a46">
-    <circle cx="430" cy="240" r="1.4" opacity=".5">
-      <animate attributeName="cy" values="260;60" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;.75;0" dur="8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="520" cy="260" r="1.1" opacity=".4">
-      <animate attributeName="cy" values="275;80" dur="6.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;.65;0" dur="6.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="695" cy="250" r="1.5" opacity=".5">
-      <animate attributeName="cy" values="270;50" dur="7.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;.8;0" dur="7.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="775" cy="235" r="1.2" opacity=".45">
-      <animate attributeName="cy" values="265;75" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;.6;0" dur="9s" repeatCount="indefinite"/>
-    </circle>
+    <circle cx="290" cy="300" r="1.5"><animate attributeName="cy" values="350;40" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.85;0" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="385" cy="320" r="1.3"><animate attributeName="cy" values="355;60" dur="5.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.75;0" dur="5.8s" repeatCount="indefinite"/></circle>
+    <circle cx="470" cy="330" r="1.8"><animate attributeName="cy" values="355;30" dur="6.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="6.4s" repeatCount="indefinite"/></circle>
+    <circle cx="555" cy="340" r="1.2"><animate attributeName="cy" values="355;75" dur="5.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="5.2s" repeatCount="indefinite"/></circle>
+    <circle cx="645" cy="335" r="1.6"><animate attributeName="cy" values="355;45" dur="6.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="6.1s" repeatCount="indefinite"/></circle>
+    <circle cx="735" cy="325" r="1.4"><animate attributeName="cy" values="355;55" dur="7.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0" dur="7.4s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="310" r="1.5"><animate attributeName="cy" values="350;70" dur="6.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.75;0" dur="6.8s" repeatCount="indefinite"/></circle>
+    <circle cx="915" cy="300" r="1.2"><animate attributeName="cy" values="350;50" dur="8.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="8.2s" repeatCount="indefinite"/></circle>
   </g>
 
-  <!-- dark backing pill behind title for legibility -->
-  <ellipse cx="600" cy="148" rx="310" ry="54" fill="#060203" opacity=".68" filter="url(#haze)"/>
+  <!-- dark legibility aura behind main name -->
+  <ellipse cx="600" cy="182" rx="390" ry="62" fill="#050002" opacity=".76" filter="url(#haze)"/>
 
-  <rect width="1200" height="300" fill="url(#scan)" opacity=".035"/>
-  <rect width="1200" height="300" fill="url(#vig)"/>
+  <!-- scanlines & deep vignette -->
+  <rect width="1200" height="360" fill="url(#scan)" opacity=".04"/>
+  <rect width="1200" height="360" fill="url(#vig)"/>
 
-  <!-- typography (system serif + monospace, no external fonts) -->
-  <g fill="none" stroke="#dc143c" stroke-width="1" opacity=".95">
-    <circle cx="478" cy="38" r="6"/>
-    <polygon points="478,44 474.5,33.1 483.7,39.9 472.3,39.9 481.5,33.1"/>
-    <circle cx="722" cy="38" r="6"/>
-    <polygon points="722,44 718.5,33.1 727.7,39.9 716.3,39.9 725.5,33.1"/>
+  <!-- BLINKING 666 RITUAL SEALS (top center + flanking crests) -->
+  <g filter="url(#blinkGlow)">
+    <text x="600" y="54" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="22" font-weight="700" letter-spacing="12" fill="#ff1a35">666
+      <animate attributeName="opacity" values="1;1;.12;1;.18;1;1;.08;.95;1" keyTimes="0;.36;.39;.42;.45;.48;.82;.85;.88;1" dur="3.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="245" y="294" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" letter-spacing="6" fill="#ff1a35">666
+      <animate attributeName="opacity" values=".9;.15;.95;.9;.1;.9" keyTimes="0;.22;.26;.68;.72;1" dur="4.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="955" y="294" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="700" letter-spacing="6" fill="#ff1a35">666
+      <animate attributeName="opacity" values=".9;.9;.12;.95;.18;.9" keyTimes="0;.46;.5;.54;.58;1" dur="4.2s" repeatCount="indefinite"/>
+    </text>
   </g>
-  <text x="600" y="42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="6" fill="#dc143c" opacity=".95">SIGIL OF SILICON</text>
-  <text x="600" y="160" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="60" font-weight="700" letter-spacing="10" fill="url(#titleGrad)" filter="url(#textGlow)">SILICON ABYSS</text>
-  <text x="600" y="200" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing="4.5" fill="#c9a5ab">forged in void · awakened in firmware</text>
-  <text x="600" y="274" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="5" fill="#b81833" opacity=".92">†  ENTER THE CIRCUIT  †</text>
+
+  <!-- flanking top vector micro-pentagrams -->
+  <g fill="none" stroke="#dc143c" stroke-width="1.1" opacity=".95">
+    <circle cx="520" cy="46" r="7"/>
+    <polygon points="520,53 515.9,40.3 526.7,48.2 513.3,48.2 524.1,40.3"/>
+    <circle cx="680" cy="46" r="7"/>
+    <polygon points="680,53 675.9,40.3 686.7,48.2 673.3,48.2 684.1,40.3"/>
+  </g>
+
+  <!-- HERO NAME -->
+  <text x="600" y="196" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" letter-spacing="8" fill="url(#nameGrad)" filter="url(#fireText)">R. PRAVEEN SURYA</text>
+
+  <!-- demonic subtitle & bottom seal -->
+  <text x="600" y="238" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" letter-spacing="4.5" fill="#d4aeb5">†  BORN OF THE ABYSS · FORGED IN DARKNESS  †</text>
+  <text x="600" y="330" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="5" fill="#d91e3c">VI · VI · VI   †   ENTER THE INFERNO   †   VI · VI · VI</text>
 </svg>

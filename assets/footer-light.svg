@@ -1,63 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="footer. gothic corridor leading into a crimson sigil">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="666. gothic cathedral portal with crimson inverted pentagram">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d4c3c7"/>
-      <stop offset=".35" stop-color="#e5d9dc"/>
-      <stop offset="1" stop-color="#f5eef0"/>
+      <stop offset="0" stop-color="#cfb9be"/>
+      <stop offset=".38" stop-color="#e5d7da"/>
+      <stop offset="1" stop-color="#f6eef0"/>
     </linearGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#7a0014" stop-opacity="0"/>
-      <stop offset=".35" stop-color="#8b0015" stop-opacity=".22"/>
+      <stop offset=".35" stop-color="#8b0015" stop-opacity=".24"/>
       <stop offset="1" stop-color="#5c0010" stop-opacity=".08"/>
     </linearGradient>
-    <radialGradient id="rift" cx=".5" cy=".34" r=".36">
-      <stop offset="0" stop-color="#a8001a" stop-opacity=".22"/>
-      <stop offset=".45" stop-color="#7a0014" stop-opacity=".08"/>
+    <radialGradient id="rift" cx=".5" cy=".36" r=".4">
+      <stop offset="0" stop-color="#a8001a" stop-opacity=".25"/>
+      <stop offset=".45" stop-color="#7a0014" stop-opacity=".09"/>
       <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="vig" cx=".5" cy=".35" r=".74">
+    <radialGradient id="vig" cx=".5" cy=".38" r=".74">
       <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="1" stop-color="#3a1920" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#301218" stop-opacity=".38"/>
     </radialGradient>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="1" fill="#2b070d"/>
     </pattern>
     <filter id="haze" x="-200%" y="-200%" width="500%" height="500%">
-      <feGaussianBlur stdDeviation="20"/>
+      <feGaussianBlur stdDeviation="22"/>
     </filter>
   </defs>
 
-  <rect width="1200" height="190" fill="url(#bg)"/>
-  <rect width="1200" height="190" fill="url(#rift)"/>
+  <rect width="1200" height="230" fill="url(#bg)"/>
+  <rect width="1200" height="230" fill="url(#rift)"/>
 
-  <g fill="none" stroke="#7a0014" opacity=".32">
-    <path d="M110 190V40Q110 0 600 0Q1090 0 1090 40V190" stroke-width="1.3"/>
-    <path d="M270 190V60Q270 12 600 12Q930 12 930 60V190" stroke-width="1.1"/>
-    <path d="M415 190V72Q415 22 600 22Q785 22 785 72V190" stroke-width="1"/>
-    <path d="M510 190V82Q510 30 600 30Q690 30 690 82V190" stroke-width="1"/>
+  <g fill="none" stroke="#7a0014" opacity=".36">
+    <path d="M90 230V45Q90 0 600 0Q1110 0 1110 45V230" stroke-width="1.5"/>
+    <path d="M250 230V68Q250 12 600 12Q950 12 950 68V230" stroke-width="1.2"/>
+    <path d="M395 230V84Q395 24 600 24Q805 24 805 84V230" stroke-width="1.1"/>
+    <path d="M495 230V96Q495 34 600 34Q705 34 705 96V230" stroke-width="1.1"/>
+  </g>
+  <g fill="none" stroke="#8b0015" stroke-width="1.8" opacity=".34">
+    <path d="M310 110v72M290 162h40"/>
+    <path d="M890 110v72M870 162h40"/>
   </g>
 
   <g fill="none" stroke="url(#floor)" stroke-width="1">
-    <path d="M600 84L-500 190M600 84L-220 190M600 84L40 190M600 84L300 190M600 84L460 190M600 84L600 190M600 84L740 190M600 84L900 190M600 84L1160 190M600 84L1420 190M600 84L1700 190"/>
-    <path d="M0 90H1200M0 98H1200M0 109H1200M0 123H1200M0 140H1200M0 162H1200"/>
+    <path d="M600 108L-500 230M600 108L-220 230M600 108L40 230M600 108L300 230M600 108L460 230M600 108L600 230M600 108L740 230M600 108L900 230M600 108L1160 230M600 108L1420 230M600 108L1700 230"/>
+    <path d="M0 115H1200M0 124H1200M0 137H1200M0 153H1200M0 173H1200M0 198H1200"/>
   </g>
-  <path d="M0 84H1200" stroke="#8b0015" stroke-opacity=".2"/>
+  <path d="M0 108H1200" stroke="#8b0015" stroke-opacity=".24"/>
 
-  <ellipse cx="600" cy="58" rx="95" ry="34" fill="#9e0019" opacity=".2" filter="url(#haze)"/>
-  <path d="M562 84V52Q562 24 600 16Q638 24 638 52V84Z" fill="#efe4e7" stroke="#8b0015" stroke-width="1.2"/>
-  <circle cx="600" cy="56" r="26" fill="none" stroke="#8b0015" stroke-width="1.1" opacity=".7"/>
-  <polygon points="600,82 584.7,35 624.7,64 575.3,64 615.3,35" fill="none" stroke="#7a0014" stroke-width="1.35">
-    <animate attributeName="opacity" values=".6;1;.6" dur="5s" repeatCount="indefinite"/>
+  <ellipse cx="600" cy="74" rx="120" ry="42" fill="#9e0019" opacity=".2" filter="url(#haze)"/>
+  <path d="M550 108V66Q550 28 600 16Q650 28 650 66V108Z" fill="#efe2e5" stroke="#8b0015" stroke-width="1.5"/>
+  <circle cx="600" cy="70" r="34" fill="none" stroke="#8b0015" stroke-width="1.3" opacity=".75"/>
+  <polygon points="600,104 580,42.5 632.3,80.5 567.7,80.5 620,42.5" fill="none" stroke="#7a0014" stroke-width="1.6">
+    <animate attributeName="opacity" values=".55;1;.55" dur="4.2s" repeatCount="indefinite"/>
   </polygon>
 
-  <g fill="none" stroke="#6e0012" stroke-width=".95" opacity=".88">
-    <circle cx="408" cy="168" r="5.5"/>
-    <polygon points="408,173.5 404.8,163.5 413.2,169.7 402.8,169.7 411.2,163.5"/>
-    <circle cx="792" cy="168" r="5.5"/>
-    <polygon points="792,173.5 788.8,163.5 797.2,169.7 786.8,169.7 795.2,163.5"/>
-  </g>
-  <text x="600" y="172" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="5" fill="#6e0012">THE SIGNAL BURNS IN THE ABYSS</text>
+  <rect width="1200" height="230" fill="url(#scan)" opacity=".02"/>
+  <rect width="1200" height="230" fill="url(#vig)"/>
 
-  <rect width="1200" height="190" fill="url(#scan)" opacity=".02"/>
-  <rect width="1200" height="190" fill="url(#vig)"/>
+  <text x="600" y="75" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" letter-spacing="3" fill="#7a0014">666
+    <animate attributeName="opacity" values="1;1;.15;1;.2;1" keyTimes="0;.4;.43;.46;.49;1" dur="3.4s" repeatCount="indefinite"/>
+  </text>
+
+  <g fill="none" stroke="#7a0014" stroke-width="1">
+    <circle cx="385" cy="204" r="6"/>
+    <polygon points="385,210 381.5,199.1 390.7,205.9 379.3,205.9 388.5,199.1"/>
+    <circle cx="815" cy="204" r="6"/>
+    <polygon points="815,210 811.5,199.1 820.7,205.9 809.3,205.9 818.5,199.1"/>
+  </g>
+  <text x="600" y="208" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="5" fill="#7a0014">666  †  THE GATE REMAINS OPEN  †  666
+    <animate attributeName="opacity" values=".95;.95;.3;.95;.4;.95" keyTimes="0;.6;.63;.66;.69;1" dur="4.6s" repeatCount="indefinite"/>
+  </text>
 </svg>
