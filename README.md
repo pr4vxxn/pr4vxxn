@@ -3,22 +3,22 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-dark.svg" width="100%" alt="SILICON ABYSS. forged in void, awakened in firmware">
+  <img src="./assets/header-dark.svg" width="100%" alt="666. R. PRAVEEN SURYA. born of the abyss, forged in darkness">
 </picture>
 
 <a href="https://git.io/typing-svg">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=DC143C&center=true&vCenter=true&width=640&lines=R.+Praveen+Surya+%C2%B7+ECE+%28Advanced+Communication+Technology%29;forged+in+silicon+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=8B0015&center=true&vCenter=true&width=640&lines=R.+Praveen+Surya+%C2%B7+ECE+%28Advanced+Communication+Technology%29;forged+in+silicon+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=B3001E&center=true&vCenter=true&width=640&lines=R.+Praveen+Surya+%C2%B7+ECE+%28Advanced+Communication+Technology%29;forged+in+silicon+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage" alt="R. Praveen Surya · ECE (Advanced Communication Technology) · forged in silicon · bound in firmware">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=FF1A35&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+ECE+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=8B0015&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+ECE+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=DC143C&center=true&vCenter=true&width=640&lines=666+%C2%B7+R.+Praveen+Surya+%C2%B7+ECE+%C2%B7+666;forged+in+darkness+%C2%B7+bound+in+firmware;edge+ai+%C2%B7+vlsi+%C2%B7+embedded+%C2%B7+iot+%C2%B7+energy+storage" alt="666 · R. Praveen Surya · ECE · forged in darkness · bound in firmware">
   </picture>
 </a>
 
 ```text
-╔═════════════════════════════════════════════╗
-║  †  the altar hums. the silicon bleeds.  †  ║
-║     a daemon wakes inside the machine.      ║
-╚═════════════════════════════════════════════╝
+╔═════════════════════════════════════════════════╗
+║  †  666 · the bells toll in the abyss · 666  †  ║
+║       a daemon wakes inside the machine.        ║
+╚═════════════════════════════════════════════════╝
 ```
 
 </div>
@@ -29,21 +29,19 @@
   <img src="./assets/divider-dark.svg" width="100%" alt="">
 </picture>
 
-## ⛧ vessel
+## ⛧ 666 · the vessel
 
 ```text
 name      : R. Praveen Surya (Surya)
 studying  : B.E. Electronics & Communication Engineering
-track     : Advanced Communication Technology
 college   : Chennai Institute of Technology, Chennai
 batch     : 2024 - 2028
-cgpa      : 7.4
 wandering : edge ai / neuromorphic computing / vlsi / embedded / iot / energy storage
 ```
 
 I build small things that sense, decide and act, and I write about the materials that might power them next.
 
-*Somewhere between a transistor and a curse, there is an abyss. I forge things there.*
+*Somewhere beneath the noise and the dark, there is an abyss. I forge things there.*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
@@ -67,7 +65,7 @@ I build small things that sense, decide and act, and I write about the materials
   <img src="./assets/divider-dark.svg" width="100%" alt="">
 </picture>
 
-## ⛧ grimoire & manuscripts
+## ⛧ forbidden grimoire
 
 - **Silicon-Carbon Batteries for Next-Generation Energy Storage**: *Journal of Solid State Chemistry, Elsevier* (Published, Peer-Reviewed)
 - **Engineering MXene-Derived 2D Materials for Advanced Solid Electrolytes and Energy Storage Devices**: *Springer* (Published, Peer-Reviewed)
@@ -101,7 +99,7 @@ I build small things that sense, decide and act, and I write about the materials
 
 ```text
 domains : Edge AI · Neuromorphic Computing · VLSI Design · Embedded Systems
-          IoT · Semiconductor Technologies · Energy Storage · Advanced Communication
+          IoT · Semiconductor Technologies · Energy Storage
 ```
 
 <picture>
@@ -110,7 +108,7 @@ domains : Edge AI · Neuromorphic Computing · VLSI Design · Embedded Systems
   <img src="./assets/divider-dark.svg" width="100%" alt="">
 </picture>
 
-## ⛧ seals & trials
+## ⛧ blood oaths & trials
 
 ```text
 [ NASSCOM Hackathon ]  second round qualifier, all-india platform
@@ -127,7 +125,7 @@ domains : Edge AI · Neuromorphic Computing · VLSI Design · Embedded Systems
   <img src="./assets/divider-dark.svg" width="100%" alt="">
 </picture>
 
-## ⛧ summon
+## ⛧ summon the daemon
 
 <div align="center">
 
@@ -145,13 +143,13 @@ domains : Edge AI · Neuromorphic Computing · VLSI Design · Embedded Systems
 <br/>
 
 ```text
-†  if you are reading this, the daemon is still running  †
+†  666  ·  if you are reading this, the ritual is still running  ·  666  †
 ```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-  <img src="./assets/footer-dark.svg" width="100%" alt="footer. obsidian cathedral corridor leading into a crimson abyssal sigil">
+  <img src="./assets/footer-dark.svg" width="100%" alt="666. infernal obsidian cathedral portal with glowing inverted pentagram">
 </picture>
 
 </div>
